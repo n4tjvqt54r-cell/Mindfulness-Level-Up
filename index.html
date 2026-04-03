@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Level Up — Mindfulness & Growth</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⬆</text></svg>">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <div id="app-shell">
+    <nav id="sidebar">
+      <div class="nav-brand">
+        <span class="brand-icon">⬆</span>
+        <span class="brand-text">Level Up</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#/" data-route="/" class="nav-link active">
+          <span class="nav-icon">📊</span><span class="nav-label">Dashboard</span>
+        </a></li>
+        <li><a href="#/checkin" data-route="/checkin" class="nav-link">
+          <span class="nav-icon">✅</span><span class="nav-label">Check-in</span>
+        </a></li>
+        <li><a href="#/area/wife" data-route="/area/wife" class="nav-link">
+          <span class="nav-icon">💕</span><span class="nav-label">Relationship</span>
+        </a></li>
+        <li><a href="#/area/health" data-route="/area/health" class="nav-link">
+          <span class="nav-icon">💪</span><span class="nav-label">Health</span>
+        </a></li>
+        <li><a href="#/area/confidence" data-route="/area/confidence" class="nav-link">
+          <span class="nav-icon">🔥</span><span class="nav-label">Confidence</span>
+        </a></li>
+        <li><a href="#/area/work" data-route="/area/work" class="nav-link">
+          <span class="nav-icon">🎯</span><span class="nav-label">Work</span>
+        </a></li>
+        <li><a href="#/habits" data-route="/habits" class="nav-link">
+          <span class="nav-icon">🔄</span><span class="nav-label">Habits</span>
+        </a></li>
+        <li><a href="#/routines" data-route="/routines" class="nav-link">
+          <span class="nav-icon">⏰</span><span class="nav-label">Routines</span>
+        </a></li>
+        <li><a href="#/journal" data-route="/journal" class="nav-link">
+          <span class="nav-icon">📝</span><span class="nav-label">Journal</span>
+        </a></li>
+        <li><a href="#/settings" data-route="/settings" class="nav-link">
+          <span class="nav-icon">⚙️</span><span class="nav-label">Settings</span>
+        </a></li>
+      </ul>
+    </nav>
+
+    <main id="app">
+      <div class="loading">Loading...</div>
+    </main>
+
+    <nav id="bottom-nav">
+      <a href="#/" data-route="/" class="bottom-link active">
+        <span>📊</span><span>Home</span>
+      </a>
+      <a href="#/checkin" data-route="/checkin" class="bottom-link">
+        <span>✅</span><span>Check-in</span>
+      </a>
+      <a href="#/habits" data-route="/habits" class="bottom-link">
+        <span>🔄</span><span>Habits</span>
+      </a>
+      <a href="#/journal" data-route="/journal" class="bottom-link">
+        <span>📝</span><span>Journal</span>
+      </a>
+      <a href="#/settings" data-route="/settings" class="bottom-link">
+        <span>⚙️</span><span>More</span>
+      </a>
+    </nav>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+</body>
+</html>
